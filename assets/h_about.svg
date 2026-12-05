@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64" role="img" aria-label="about_me">
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,monospace}.ty{animation:ty 7s steps(10) infinite}@keyframes ty{0%{width:0}25%,100%{width:152px}}.cur{animation:cm 7s steps(10) infinite,blink .9s steps(1) infinite}@keyframes cm{0%{transform:translateX(0)}25%,100%{transform:translateX(146px)}}@keyframes blink{50%{opacity:0}}.run{animation:run 3.5s ease-in-out infinite alternate}@keyframes run{to{transform:translateX(678px)}}.pulse{animation:pulse 1.4s infinite}@keyframes pulse{50%{opacity:.2}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39ff88"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff88" stop-opacity=".9"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".25"/><stop offset="1" stop-color="#a855f7" stop-opacity=".9"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#22d3ee" fill-opacity=".12"/></pattern>
+<clipPath id="frame"><rect width="1000" height="64" rx="16"/></clipPath>
+
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="64" fill="#04060b"/>
+<rect width="1000" height="64" fill="url(#dots)"/>
+<rect x="0" y="0" width="5" height="64" fill="#39ff88" filter="url(#glow)"/><text x="28" y="27" font-size="11" fill="#7d8da1" letter-spacing="3">SECTION 01 // SUBJECT DOSSIER</text><clipPath id="hc"><rect class="ty" x="28" y="30" width="152" height="30"/></clipPath><g clip-path="url(#hc)"><text x="28" y="50" font-size="22" font-weight="700" fill="#e6edf3"><tspan fill="#39ff88">&gt; </tspan>about_me</text></g><rect class="cur" x="28" y="34" width="12" height="20" fill="#39ff88"/><line x1="192" y1="44" x2="960" y2="44" stroke="#39ff88" stroke-opacity=".25"/><rect class="run" x="192" y="42.5" width="90" height="3" rx="1.5" fill="#39ff88" filter="url(#glow)"/><circle cx="966" cy="44" r="4" fill="#39ff88" class="pulse"/>
+</g>
+<rect x="1" y="1" width="998" height="62" rx="15" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
